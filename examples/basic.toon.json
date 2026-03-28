@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "format": "toon",
+  "metadata": {
+    "cluster_id": "b3d7e1a2-4f8c-4a2e-9b1d-0c3f5e7a9b2d",
+    "session_ids": [
+      "a1b2c3d4-1111-2222-3333-444455556666",
+      "f9e8d7c6-aaaa-bbbb-cccc-ddddeeee0000"
+    ],
+    "created_at": "2025-06-15T14:30:00Z",
+    "total_tokens": 847,
+    "source_models": ["claude-3-5-sonnet", "claude-3-5-sonnet"]
+  },
+  "segments": [
+    {
+      "id": "seg-0001",
+      "role": "system",
+      "content": "You are helping design a distributed system for real-time data processing.",
+      "token_count": 16,
+      "source_model": "claude-3-5-sonnet",
+      "source_session_id": "a1b2c3d4-1111-2222-3333-444455556666",
+      "timestamp": "2025-06-15T14:00:00Z",
+      "injection_priority": 95
+    },
+    {
+      "id": "seg-0002",
+      "role": "user",
+      "content": "We decided to use Kafka for the event bus and Postgres for persistence. Redis for caching.",
+      "token_count": 22,
+      "source_model": "claude-3-5-sonnet",
+      "source_session_id": "a1b2c3d4-1111-2222-3333-444455556666",
+      "timestamp": "2025-06-15T14:01:00Z",
+      "injection_priority": 80
+    },
+    {
+      "id": "seg-0003",
+      "role": "assistant",
+      "content": "Good stack. For the Kafka consumer groups, you'll want at least 3 partitions per topic to allow horizontal scaling. The key decision is whether consumers are idempotent — if not, you'll need exactly-once semantics which adds overhead.",
+      "token_count": 48,
+      "source_model": "claude-3-5-sonnet",
+      "source_session_id": "a1b2c3d4-1111-2222-3333-444455556666",
+      "timestamp": "2025-06-15T14:01:30Z",
+      "injection_priority": 75
+    },
+    {
+      "id": "seg-0004",
+      "role": "user",
+      "content": "We chose idempotent consumers. Each event has a UUID we check against Redis before processing.",
+      "token_count": 22,
+      "source_model": "claude-3-5-sonnet",
+      "source_session_id": "f9e8d7c6-aaaa-bbbb-cccc-ddddeeee0000",
+      "timestamp": "2025-06-15T14:15:00Z",
+      "injection_priority": 85
+    }
+  ]
+}
